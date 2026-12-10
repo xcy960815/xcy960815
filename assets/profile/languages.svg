@@ -1,34 +1,34 @@
-<svg data-source-hash="a34cd2a3d702feb601a306737df2662bf621a52c96550ee228d051d30ae7116f" xmlns="http://www.w3.org/2000/svg" width="440" height="258" viewBox="0 0 440 258" role="img" aria-labelledby="title desc">
+<svg data-source-hash="b7d7dedc4eddffc00e973ded66accf92e22a741c9d412cfad6b3dd2c7e7a8914" xmlns="http://www.w3.org/2000/svg" width="440" height="258" viewBox="0 0 440 258" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
-<desc id="desc">TypeScript: 44.9%; Rust: 10.4%; Vue: 9.9%; Swift: 8.2%; PLpgSQL: 7.0%; Other: 19.7%</desc>
+<desc id="desc">TypeScript: 45.0%; Rust: 10.4%; Vue: 9.9%; Swift: 8.1%; PLpgSQL: 6.9%; Other: 19.7%</desc>
 <rect x="0.5" y="0.5" width="439" height="257" rx="12" fill="#1a1b27" stroke="#2a2f45"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="26" y="36" font-size="22" fill="#70a5fd" text-anchor="start" font-weight="600">Most Used Languages</text>
 <text x="26" y="68" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">TypeScript</text>
-<text x="414" y="68" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">44.9%</text>
+<text x="414" y="68" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">45.0%</text>
 <rect x="26" y="74" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="74" width="174.29" height="5" rx="2.5" fill="#3178c6"/>
+<rect x="26" y="74" width="174.45" height="5" rx="2.5" fill="#3178c6"/>
 <text x="26" y="95" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">Rust</text>
 <text x="414" y="95" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">10.4%</text>
 <rect x="26" y="101" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="101" width="40.36" height="5" rx="2.5" fill="#dea584"/>
+<rect x="26" y="101" width="40.33" height="5" rx="2.5" fill="#dea584"/>
 <text x="26" y="122" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">Vue</text>
 <text x="414" y="122" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">9.9%</text>
 <rect x="26" y="128" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="128" width="38.34" height="5" rx="2.5" fill="#41b883"/>
+<rect x="26" y="128" width="38.31" height="5" rx="2.5" fill="#41b883"/>
 <text x="26" y="149" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">Swift</text>
-<text x="414" y="149" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">8.2%</text>
+<text x="414" y="149" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">8.1%</text>
 <rect x="26" y="155" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="155" width="31.63" height="5" rx="2.5" fill="#F05138"/>
+<rect x="26" y="155" width="31.61" height="5" rx="2.5" fill="#F05138"/>
 <text x="26" y="176" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">PLpgSQL</text>
-<text x="414" y="176" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">7.0%</text>
+<text x="414" y="176" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">6.9%</text>
 <rect x="26" y="182" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="182" width="26.97" height="5" rx="2.5" fill="#336790"/>
+<rect x="26" y="182" width="26.95" height="5" rx="2.5" fill="#336790"/>
 <text x="26" y="203" font-size="13" fill="#a9b1d6" text-anchor="start" font-weight="400">Other</text>
 <text x="414" y="203" font-size="13" fill="#a9b1d6" text-anchor="end" font-weight="400">19.7%</text>
 <rect x="26" y="209" width="388" height="5" rx="2.5" fill="#2a2f45"/>
-<rect x="26" y="209" width="76.42" height="5" rx="2.5" fill="#6b7394"/>
+<rect x="26" y="209" width="76.36" height="5" rx="2.5" fill="#6b7394"/>
 <text x="26" y="231" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Share of code bytes in owned public, non-fork repositories.</text>
-<text x="26" y="249" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Updated 2026-12-10 02:28 UTC+08:00</text>
+<text x="26" y="249" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Updated 2026-12-10 15:51 UTC+08:00</text>
 </g>
 </svg>

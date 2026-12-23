@@ -1,4 +1,4 @@
-<svg data-source-hash="42fd621aa81a3df12acb93c3417922905372451396e9eee9bfa63255ab8a5a66" xmlns="http://www.w3.org/2000/svg" width="440" height="258" viewBox="0 0 440 258" role="img" aria-labelledby="title desc">
+<svg data-source-hash="7615e2001a387888066c2e6485edc8ff24c7c205770d65128eba2bd1ced6edee" xmlns="http://www.w3.org/2000/svg" width="440" height="258" viewBox="0 0 440 258" role="img" aria-labelledby="title desc">
 <title id="title">Most used languages</title>
 <desc id="desc">TypeScript: 45.2%; Rust: 10.2%; Vue: 9.9%; Swift: 8.2%; PLpgSQL: 6.9%; Other: 19.6%</desc>
 <rect x="0.5" y="0.5" width="439" height="257" rx="12" fill="#1a1b27" stroke="#2a2f45"/>
@@ -29,6 +29,6 @@
 <rect x="26" y="209" width="388" height="5" rx="2.5" fill="#2a2f45"/>
 <rect x="26" y="209" width="76.08" height="5" rx="2.5" fill="#6b7394"/>
 <text x="26" y="231" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Share of code bytes in owned public, non-fork repositories.</text>
-<text x="26" y="249" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Updated 2026-12-23 15:22 UTC+08:00</text>
+<text x="26" y="249" font-size="11" fill="#a9b1d6" text-anchor="start" font-weight="400">Updated 2026-12-24 04:34 UTC+08:00</text>
 </g>
 </svg>
